@@ -5,8 +5,8 @@
 ![菜单栏效果](screenshots/title.png)
 
 ```
-CPU 60° 23W        ← 第一排：CPU 温度 + 功耗
-GPU 62° 75W        ← 第二排：GPU 温度 + 功耗
+CPU 55° 11W        ← 第一排：CPU 温度 + 功耗
+GPU 56° 61W        ← 第二排：GPU 温度 + 功耗
 ```
 
 ## 为什么做这个
